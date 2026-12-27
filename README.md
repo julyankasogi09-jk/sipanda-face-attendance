@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a05c5b4f-c712-410e-813d-b67a49d3e0a4" /># SIPANDA — Sistem Informasi Presensi dan Data Siswa
+# SIPANDA — Sistem Informasi Presensi dan Data Siswa
 
 **SIPANDA** (*Sistem Informasi Presensi dan Data Siswa*) adalah aplikasi web presensi siswa berbasis **pengenalan wajah (*Face Recognition*)** yang dirancang untuk **SMK Negeri 1 Trimurjo**. Sistem ini menggabungkan antarmuka web **Laravel 12** dengan layanan AI **Python FastAPI + InsightFace** untuk mencatat kehadiran siswa secara otomatis melalui webcam tanpa kartu dan tanpa antrean.
 
