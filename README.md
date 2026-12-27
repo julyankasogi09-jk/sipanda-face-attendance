@@ -145,7 +145,7 @@ Akses aplikasi melalui browser di: `http://127.0.0.1:8002`
 
 ---
 
-## Catatan Privasi & Keamanan (Portofolio)
+## Catatan Privasi & Keamanan
 - File `.env`, `vendor/`, `node_modules/`, cache log, backup database (`.sql` selain `schema_3nf.sql`), serta foto wajah siswa pada `laravel-app/storage/app/public/faces/` sengaja dikecualikan melalui `.gitignore` demi menjaga keamanan kredensial dan privasi data siswa.
 - Untuk penggunaan produksi di sekolah, pastikan mengganti password akun default setelah login pertama.
 
