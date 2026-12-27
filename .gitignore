@@ -1,0 +1,81 @@
+# =========================================================
+# Environment, Secrets & Credentials
+# =========================================================
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.crt
+auth.json
+
+# =========================================================
+# Dependencies (PHP / Node.js / Python)
+# =========================================================
+vendor/
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# =========================================================
+# Sensitive Data, Student Face Photos & Database Dumps
+# =========================================================
+laravel-app/storage/app/public/faces/
+laravel-app/storage/app/private/
+*.sql
+!schema_3nf.sql
+*.sqlite
+*.sqlite3
+*.db
+*.xlsx
+*.xls
+*.csv
+
+# =========================================================
+# Laravel Runtime, Cache & Build Artifacts
+# =========================================================
+laravel-app/public/build/
+laravel-app/public/hot
+laravel-app/public/storage
+laravel-app/storage/*.key
+laravel-app/storage/logs/*.log
+laravel-app/storage/framework/cache/data/*
+!laravel-app/storage/framework/cache/data/.gitignore
+laravel-app/storage/framework/sessions/*
+!laravel-app/storage/framework/sessions/.gitignore
+laravel-app/storage/framework/views/*
+!laravel-app/storage/framework/views/.gitignore
+laravel-app/storage/pail/
+.phpunit.result.cache
+.phpunit.cache/
+
+# =========================================================
+# AI Model Cache & Binary Weights
+# =========================================================
+.insightface/
+*.onnx
+*.pkl
+*.npy
+*.npz
+
+# =========================================================
+# IDE, OS & Temporary Files
+# =========================================================
+.vscode/
+.idea/
+.fleet/
+.nova/
+.zed/
+.phpactor.json
+.DS_Store
+Thumbs.db
+*.log
+*.zip
+*.rar
+Homestead.json
+Homestead.yaml
